@@ -1,0 +1,3 @@
+# Página interna de briefing: não indexar.
+User-agent: *
+Disallow: /
