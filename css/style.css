@@ -150,11 +150,11 @@ main { margin-left: var(--sidebar); }
   line-height: .86; letter-spacing: -.02em;
   margin: 28px 0 24px;
 }
-/* nome nas cores escolhidas: Musgo (integridade) e o degradê Musgo → Ouro da logo */
-.hero__title { color: #34533F; }
+/* nome nas cores escolhidas: Verde oliva (integridade) e o degradê Oliva → Dourado areia da logo */
+.hero__title { color: #757054; }
 .hero__title em {
   padding-left: .5em;
-  background: linear-gradient(100deg, #34533F, #3A5741 30%, #D8AD59 85%);
+  background: linear-gradient(100deg, #757054, #77725A 30%, #D4B585 85%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .hero__role { font-size: clamp(18px, 2vw, 24px); font-weight: 300; line-height: 1.35; }
@@ -892,7 +892,7 @@ textarea { resize: vertical; }
 .op { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); padding: 24px; display: grid; gap: 18px; align-content: start; }
 .op__head h3 { font-family: var(--serif); font-weight: 400; font-size: 40px; line-height: 1; margin-top: 4px; }
 .op__head p { font-size: 14px; color: var(--ink-2); }
-.op__hero { display: grid; gap: 10px; padding: 18px; border-radius: 16px; background: #F4EEE5; }
+.op__hero { display: grid; gap: 10px; padding: 18px; border-radius: 16px; background: #F7EDE3; }
 .op__hero svg { width: 100%; height: auto; aspect-ratio: 1; max-height: 420px; }
 .op__axis { display: flex; align-items: center; gap: 10px; font-size: 13px; color: #4A443D; }
 .op__axis b { color: #1F1C18; }
@@ -904,8 +904,8 @@ textarea { resize: vertical; }
 .op__traits small { font-family: var(--mono); font-size: 11px; color: var(--muted); text-align: right; }
 .meter { display: flex; gap: 4px; }
 .meter i { width: 22px; height: 8px; border-radius: 99px; background: var(--line-2); }
-.meter[data-v="1"] i:nth-child(-n+1), .meter[data-v="2"] i:nth-child(-n+2), .meter[data-v="3"] i:nth-child(-n+3) { background: linear-gradient(90deg, #34533F, #D8AD59); }
-.op__text { font-size: 15px; color: var(--ink-2); padding-left: 14px; border-left: 2px solid #D8AD59; }
+.meter[data-v="1"] i:nth-child(-n+1), .meter[data-v="2"] i:nth-child(-n+2), .meter[data-v="3"] i:nth-child(-n+3) { background: linear-gradient(90deg, #757054, #D4B585); }
+.op__text { font-size: 15px; color: var(--ink-2); padding-left: 14px; border-left: 2px solid #D4B585; }
 .op__layers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 .layer { margin: 0; display: grid; gap: 10px; padding: 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--paper); align-content: start; }
 .layer__img { border-radius: 10px; background: #F4EEE5; padding: 10px; }
@@ -921,8 +921,8 @@ textarea { resize: vertical; }
 .logo-sun p { color: var(--ink-2); max-width: 72ch; }
 .logo-sun__icon {
   aspect-ratio: 1; border-radius: 50%;
-  background: radial-gradient(circle at 50% 50%, #D8AD59 0 30%, transparent 31%),
-              repeating-conic-gradient(from 0deg, color-mix(in srgb, #D8AD59 70%, transparent) 0 5deg, transparent 5deg 30deg);
+  background: radial-gradient(circle at 50% 50%, #D4B585 0 30%, transparent 31%),
+              repeating-conic-gradient(from 0deg, color-mix(in srgb, #D4B585 70%, transparent) 0 5deg, transparent 5deg 30deg);
   -webkit-mask: radial-gradient(circle, #000 68%, transparent 70%); mask: radial-gradient(circle, #000 68%, transparent 70%);
   animation: spin 40s linear infinite;
 }
@@ -956,7 +956,7 @@ textarea { resize: vertical; }
    ========================================================== */
 
 .chosen { display: grid; gap: 14px; }
-.chosen__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.chosen__grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
 .cc { display: grid; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: var(--card); }
 .cc__color {
   min-height: 220px; padding: 20px; text-align: left;
@@ -990,7 +990,6 @@ textarea { resize: vertical; }
 .lockup svg { width: 100%; max-width: 300px; height: auto; aspect-ratio: 1; }
 .full-logo .lockup { padding: 48px 24px 40px; }
 .full-logo .lockup svg { max-width: 204px; } /* 40% menor que os 340px anteriores */
-.full-logo .lockup svg.logo--op1 { max-width: 224px; } /* versão horizontal 10% maior */
 .bp__stage { padding: 0; border: 0; min-height: 0; display: block; background: none; }
 .seg--op button { padding: 6px 14px; }
 
@@ -1000,7 +999,7 @@ textarea { resize: vertical; }
 .lc--wide { grid-column: 1 / -1; }
 .lc--wide .lc__color { width: 220px; }
 
-@media (max-width: 1100px) { .chosen__grid { grid-template-columns: 1fr 1fr; } .type-grid { grid-template-columns: 1fr; } }
+@media (max-width: 1100px) { .chosen__grid { grid-template-columns: repeat(3, 1fr); } .type-grid { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .chosen__grid { grid-template-columns: 1fr; } .layer { grid-template-columns: 80px 1fr; } }
 .cc { grid-template-rows: 200px 1fr; }
 .cc__color { min-height: 0; }
@@ -1010,9 +1009,10 @@ textarea { resize: vertical; }
 
 /* sem style="" no HTML (CSP sem 'unsafe-inline') */
 .pal-register__field { display: grid; gap: 6px; }
-.lc__color--musgo { background: #34533F; }
-.lc__color--ouro { background: #D8AD59; }
-.lc__color--traco { background: linear-gradient(90deg, #34533F 0%, #3A5640 40%, #D8AD59 100%); }
+.lc__color--oliva { background: #757054; }
+.lc__color--dourado { background: #D4B585; }
+.lc__color--traco { overflow: hidden; }
+[data-grad-sample] svg { display: block; width: 100%; height: 100%; }
 .pal-history { grid-column: 1 / -1; }
 .pal-history__empty { font-size: 14px; }
 
@@ -1071,3 +1071,38 @@ textarea { resize: vertical; }
   .bp .pal-register { padding: 14px; }
   .bp .pal-register .btn { justify-content: center; text-align: center; }
 }
+
+/* Seção 08 com uma logo só: diagrama à esquerda, leitura e camadas à direita */
+.ops--single { grid-template-columns: 1fr; }
+.ops--single .op { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); column-gap: 28px; }
+.ops--single .op__head { grid-column: 1 / -1; }
+.ops--single .op__side { display: grid; gap: 16px; align-content: start; }
+@media (max-width: 1100px) { .ops--single .op { grid-template-columns: 1fr; } }
+/* logo NS é mais larga que alta: sem forçar quadrado */
+.lockup svg, .op__hero svg, .layer__img svg { aspect-ratio: auto; }
+.ops--single .op__hero { align-self: start; }
+.chosen__grid .cc__valor { font-size: clamp(22px, 2.2vw, 34px); hyphens: none; overflow-wrap: normal; word-break: keep-all; }
+
+/* amostra do degradê na paleta escolhida */
+.chosen__grad { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 18px; align-items: center; width: 100%; margin-top: 12px; padding: 12px; text-align: left; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+.chosen__grad-bar { display: block; height: 72px; border-radius: 12px; overflow: hidden; }
+.chosen__grad-info { display: grid; gap: 4px; }
+.chosen__grad-info b { font-size: 15px; }
+.chosen__grad-info small { font-size: 13px; color: var(--muted); }
+.chosen__grad-info code { font-family: var(--mono); font-size: 12px; }
+@media (max-width: 700px) { .chosen__grad { grid-template-columns: 1fr; } }
+
+/* degradê da marca no lugar da iridescência */
+.iri__swatch--grad { animation: none; filter: none; box-shadow: none; overflow: hidden; }
+.iri--grad .chip { margin-top: 12px; }
+.textures--3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 700px) { .textures--3 { grid-template-columns: 1fr; } }
+
+/* hero: o degradê da marca (oliva → dourado), transparente, no lugar da iridescência */
+.hero__orb { background: none; overflow: hidden; opacity: .38; filter: blur(70px); }
+.hero__orb svg { width: 100%; height: 100%; }
+
+/* lockup: logo 40% menor, nome do mesmo tamanho, distância reduzida na mesma proporção */
+.lockup { gap: 11px; }
+.lockup svg { max-width: 180px; }
+.full-logo .lockup svg { max-width: 122px; }
